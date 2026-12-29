@@ -24,3 +24,12 @@ Os wrappers são descritores e validadores: não executam código de terceiros. 
 
 ## Estado inicial
 Nenhum candidato externo está aprovado. Consulte o registro antes de qualquer avaliação.
+
+## NexIA Atlas OS
+
+- [Site publicado](https://nexia-atlas-os.bolt.host/)
+- [Catálogo](https://nexia-atlas-os.bolt.host/#catalogo)
+- [Estrutura e método](https://nexia-atlas-os.bolt.host/#estrutura-e-metodo)
+
+
+
